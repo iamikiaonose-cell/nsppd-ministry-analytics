@@ -17,3 +17,12 @@ An independent portfolio case study by Ezekiel Oga. It compares cumulative video
 ## Source and scope
 
 The [Digital Creators snapshot](https://digitalcreators.jp/en/channel/en/UCLg4NCAJxhIvD4IRV__LOFg/videos/) contained 50 records. Two zero-duration entries were excluded. Videos had different amounts of time to accrue views. Counts represent cumulative video views.
+
+
+## Explore the dashboard
+
+- [View the one-page PDF preview](NSPPD_Dashboard_Preview.pdf)
+- [Download the interactive Excel dashboard](NSPPD_Ministry_Dashboard.xlsx)
+- [View the SQLite queries](analysis.sql)
+
+Open the workbook in desktop Excel to use the programme slicer with the saved snapshot. Refreshing the query requires the original source CSV.
