@@ -21,7 +21,7 @@ The [Digital Creators snapshot](https://digitalcreators.jp/en/channel/en/UCLg4NC
 
 ## Explore the dashboard
 
-- [View the one-page PDF preview](NSPPD_Dashboard_Preview.pdf)
+- [Download the one-page PDF dashboard](https://github.com/iamikiaonose-cell/nsppd-ministry-analytics/raw/refs/heads/main/NSPPD_Dashboard_Preview.pdf) (opens or downloads directly, without GitHub’s embedded viewer)
 - [Download the interactive Excel dashboard](NSPPD_Ministry_Dashboard.xlsx)
 - [View the SQLite queries](analysis.sql)
 
